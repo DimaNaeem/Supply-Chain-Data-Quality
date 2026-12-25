@@ -1,5 +1,3 @@
-# Supply-Chain-Data-Quality
-
 # Supply Chain Data Quality and Delivery Analysis
 
 **Status:** data quality testing complete; delivery analysis in progress.
@@ -15,6 +13,7 @@ Python (pandas), SQL (SQLite), Google Colab
 - Product Description is 100% blank; Order Zipcode is 86.2% blank
 - No rows shipped before the order date, and no zero or negative quantity or sales
 - Exception: 7,754 cancelled rows still have shipping days
+- Late delivery" status matched the shipping days for all rows that were not cancelled
 
 ## Cleaning test
 The original data passed the rule checks, so **I added errors to a copy for testing**.
