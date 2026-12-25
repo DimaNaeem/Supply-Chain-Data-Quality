@@ -30,3 +30,5 @@ Five SQL tests passed: row count, duplicate IDs, shipping mode values, quantity,
 
 ## Issue found during loading
 Only 118,795 rows loaded at first. Uploading the file again gave all 180,519.
+
+All non-cancelled First Class rows show 2 actual days against 1 scheduled day. Possible causes: unrealistic delivery promise, date recording rule, or generated data. Needs business confirmation. Status: Open.
