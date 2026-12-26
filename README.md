@@ -6,7 +6,7 @@
 [DataCo Smart Supply Chain (Kaggle)](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis): 180,519 rows. The raw file is not included.
 
 ## Tools
-Python (pandas), SQL (SQLite), Google Colab, PowerBI
+Python (pandas), SQL (SQLite), Google Colab, Power BI
 
 ## Profiling results
 - No fully repeated rows or repeated item IDs
@@ -30,8 +30,6 @@ Five SQL tests passed: row count, duplicate IDs, shipping mode values, quantity,
 
 ## Issue found during loading
 Only 118,795 rows loaded at first. Uploading the file again gave all 180,519.
-
-All non-cancelled First Class rows show 2 actual days against 1 scheduled day. Possible causes: unrealistic delivery promise, date recording rule, or generated data. Needs business confirmation. Status: Open.
 
 ## Delivery analysis
 ![Delivery dashboard](dashboard.png)
