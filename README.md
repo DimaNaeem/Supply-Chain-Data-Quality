@@ -45,3 +45,8 @@ Excludes cancelled shipments. Rows are order items.
 **Recommendation:** review delivery targets by shipping mode, starting with First Class.
 
 **Limitations:** public dataset with unusually even delivery days; the analysis does not prove the cause of delays.
+
+## Documentation
+- [Data quality rules](data_quality_rules.md)
+- [Defect and exception log](defect_log.md)
+- [Excel summary](delivery_summary.xlsx)
